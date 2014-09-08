@@ -6,7 +6,6 @@
 │   └── factor.tex >> it will be the LOFAR cookbook chapter  
 ├── factor >> all the code  
 │   ├── actions >> contains one file per action, they inherit from the action.py  
-│   │   ├── actions.py  
 │   │   ├── calibrator.py  
 │   │   ├── imager.py  
 │   │   ├── ...  
